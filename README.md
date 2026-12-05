@@ -93,7 +93,7 @@
 [![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_data_capsul.svg)](https://github.com/justinesestina)
 
 
-# 🛠 Technologies, Projects, and Domains
+# <img src="docs/assets/svg/icons/terminal.svg" width="24"> Technologies, Projects, and Domains
 
 <table border="0" cellspacing="10" cellpadding="0">
 <tr>
@@ -101,7 +101,7 @@
 <!-- LEFT: TOOLS -->
 <td width="420" valign="top" align="center">
 
-<h3>🛠 Technologies</h3>
+<h3><img src="docs/assets/svg/icons/terminal.svg" width="18"> Technologies</h3>
 <br>
 
 <table align="center" cellspacing="0" cellpadding="6">
@@ -140,7 +140,7 @@
 <!-- PROJECTS -->
 <td width="260" valign="top" align="center">
 
-<h3>🧪 Projects</h3>
+<h3><img src="docs/assets/svg/icons/folder.svg" width="18"> Projects</h3>
 <br>
 
 <div style="width:220px;">
@@ -154,7 +154,7 @@
 <!-- TECH ORBIT -->
 <td width="260" valign="top" align="center">
 
-<h3>🧠 Tech Orbit</h3>
+<h3><img src="docs/assets/svg/icons/atom.svg" width="18"> Tech Orbit</h3>
 <br>
 
 <div style="width:220px;">
@@ -170,7 +170,7 @@
 
 [![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg)](https://github.com/justinesestina)
 
-### 📊 Vital Statistics
+### <img src="docs/assets/svg/icons/activity.svg" width="20"> Vital Statistics
 
 
 <p align="center">
@@ -193,7 +193,7 @@
 <!-- LEFT: COLLAB -->
 <td width="33%" valign="top">
 
-<h2>🤝 Open to</h2>
+<h2><img src="docs/assets/svg/icons/users.svg" width="22"> Open to</h2>
 
 I'm open to working on:
 
@@ -216,7 +216,7 @@ I'm open to working on:
 <!-- RIGHT: CONTACT -->
 <td width="33%" valign="top" align="center">
 
-<h2>📫 Contact</h2>
+<h2><img src="docs/assets/svg/icons/mail.svg" width="22"> Contact</h2>
 
 <br>
 
@@ -242,10 +242,10 @@ I'm open to working on:
 [![divider_twin_serpant](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/justinesestina)
 
 <p align="center">
-⚡ Shipping end-to-end web apps — React, TypeScript, Supabase
+<img src="docs/assets/svg/icons/zap.svg" width="16"> Shipping end-to-end web apps — React, TypeScript, Supabase
 </p>
 <p align="center">
-Star ⭐ the repos if they helped you!
+<img src="docs/assets/svg/icons/star.svg" width="16"> Star the repos if they helped you!
 </p>
 
 <p align="center">
