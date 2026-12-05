@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d5bf0,100:a855f7&height=250&section=header&text=Justine%20Ragaza&fontSize=70&fontColor=ffffff&animation=twinkling" alt="Justine Ragaza profile header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d1f,45:6d5bf0,100:0d0d1f&height=250&section=header&text=Justine%20Ragaza&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=42&desc=%3E_%20full-stack%20web%20developer&descSize=18&descAlignY=68&descColor=a78bfa" alt="Justine Ragaza profile header" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&multiline=false&width=640&height=40&lines=react+%C2%B7+typescript+%C2%B7+supabase+%C2%B7+postgres;end-to-end+web+apps+%2B+business+systems;wordpress+%C2%B7+woocommerce+%C2%B7+cms+builds;iot+%C2%B7+esp32+%C2%B7+browser-to-hardware;ship+fast+%E2%80%94+no+cut+corners" alt="Typing animation of roles and stack" />
 </p>
 
 <!-- Title -->
