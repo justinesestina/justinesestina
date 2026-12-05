@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d1f,45:6d5bf0,100:0d0d1f&height=250&section=header&text=Justine%20Ragaza&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=42&desc=%3E_%20full-stack%20web%20developer&descSize=18&descAlignY=68&descColor=a78bfa" alt="Justine Ragaza profile header" />
+  <img src="./docs/assets/svg/system/header_hero.svg" width="100%" alt="Justine Ragaza profile header" />
 </p>
 
 <p align="center">
