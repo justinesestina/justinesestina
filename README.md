@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d5bf0,100:a855f7&height=250&section=header&text=Justine%20Ragaza&fontSize=70&fontColor=ffffff&animation=twinkling" alt="Justine Ragaza profile header" />
 </p>
@@ -31,6 +30,11 @@
   </a>
 </p>
 
+
+<p align="center">
+  <img src="./docs/assets/svg/system/start_here_control_surface.svg" width="92%" alt="Start Here control surface linking the README to the website, projects, and contact path" />
+</p>
+
 <p align="center">
   <a href="https://jtine.com"><b>Website</b></a>
   &nbsp;|&nbsp;
@@ -39,41 +43,131 @@
   <a href="mailto:justineragaza26@gmail.com"><b>Contact</b></a>
 </p>
 
-[![divider_cyber_cycle](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/justinesestina)
+[![divider_arc_reactor](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/justinesestina)
 
-### 👨‍💻 About
-
-```text
-$ whoami
-Full-stack web developer · 4th-year BSIT student · Antipolo City, PH
-
-$ cat focus.txt
-End-to-end web applications and business systems — requirements,
-architecture, implementation, testing. AI-assisted tooling, used
-deliberately, to ship faster without trading quality.
-
-$ ls ./top-builds
-smartprint-kiosk/   barangay-connect/   studex-ojt-tracker/
-vault-secure-store/ campus-vote/        jzenn-studio/
-```
-
-[![divider_data_capsul](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_data_capsul.svg)](https://github.com/justinesestina)
-
-# 🛠 Technologies
-
+<!-- Title -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,php,html,css&perline=8" alt="Languages" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vue,tailwind,vite,supabase,postgres,firebase,wordpress&perline=8" alt="Frameworks and platforms" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,arduino,mysql&perline=8" alt="Tools" />
+  <img src="./docs/assets/svg/pages/system_access_title.svg" width="100%" alt="System access section title" />
 </p>
 
-[![divider_circuit_pulse](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg)](https://github.com/justinesestina)
+<p align="center">
+
+<a href="https://jtine.com">
+  <img width="82%" src="./docs/assets/svg/system/portal_main.svg" alt="Jtine System portal" />
+</a>
+
+</p>
+
+<p align="center">
+
+<a href="https://jtine.com/#work">
+  <img width="32%" src="./docs/assets/svg/system/neural_lab.svg" alt="SmartPrint kiosk project" />
+</a>
+<a href="https://jtine.com/#work">
+  <img width="32%" src="./docs/assets/svg/system/molecule_lab.svg" alt="Barangay Connect project" />
+</a>
+<a href="https://jtine.com/#work">
+  <img width="32%" src="./docs/assets/svg/system/model_forge.svg" alt="StuDex project" />
+</a>
+
+</p>
+
+<p align="center">
+  <a href="https://jtine.com/#work">
+    <img width="34%" src="./docs/assets/svg/system/explore_labs_button.svg" alt="View Projects" />
+  </a>
+</p>
+
+
+[![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg)](https://github.com/justinesestina)
+
+<p align="center">
+  <img src="./docs/assets/svg/pages/hirad_core.svg" width="100%" alt="System core panel" />
+</p>
+
+
+[![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_data_capsul.svg)](https://github.com/justinesestina)
+
+
+# 🛠 Technologies, Projects, and Domains
+
+<table border="0" cellspacing="10" cellpadding="0">
+<tr>
+
+<!-- LEFT: TOOLS -->
+<td width="420" valign="top" align="center">
+
+<h3>🛠 Technologies</h3>
+<br>
+
+<table align="center" cellspacing="0" cellpadding="6">
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="32" alt="TypeScript"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="32" alt="React"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="32" alt="Vue.js"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="32" alt="Tailwind CSS"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="32" alt="Vite"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="32" alt="Supabase"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="32" alt="PostgreSQL"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="32" alt="Firebase"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="32" alt="PHP"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="32" alt="MySQL"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" width="32" alt="WordPress"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="32" alt="Git"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="32" alt="GitHub"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="32" alt="VS Code"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="32" alt="Arduino / ESP32"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="32" alt="JavaScript"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="32" alt="HTML5"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="32" alt="CSS3"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="32" alt="Vercel"/></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/framermotion/framermotion-original.svg" width="32" alt="Framer Motion"/></td>
+  </tr>
+</table>
+
+</td>
+
+<!-- PROJECTS -->
+<td width="260" valign="top" align="center">
+
+<h3>🧪 Projects</h3>
+<br>
+
+<div style="width:220px;">
+  <a href="https://jtine.com/#work">
+    <img src="docs/assets/svg/pages/tech_projects_panel.svg" width="220" alt="Projects navigation panel">
+  </a>
+</div>
+
+</td>
+
+<!-- TECH ORBIT -->
+<td width="260" valign="top" align="center">
+
+<h3>🧠 Tech Orbit</h3>
+<br>
+
+<div style="width:220px;">
+    <a href="https://jtine.com">
+        <img src="docs/assets/svg/pages/ai_domains.svg" width="220" alt="Tech orbit panel">
+    </a>
+</div>
+
+</td>
+
+</tr>
+</table>
+
+[![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg)](https://github.com/justinesestina)
 
 ### 📊 Vital Statistics
+
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=justinesestina&theme=radical" alt="Streak" />
@@ -81,21 +175,23 @@ vault-secure-store/ campus-vote/        jzenn-studio/
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=justinesestina&theme=radical" alt="GitHub profile contribution summary" />
-</p>
+</p>    
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=justinesestina&label=PROFILE%20VIEWS&color=6d5bf0&style=flat-square" alt="Views" />
 </p>
 
-[![divider_dual_energy](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/justinesestina)
+[![divider_twin_serpant](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/justinesestina)
 
 <table width="100%" border="0" cellspacing="10" cellpadding="0">
 <tr>
 
 <!-- LEFT: COLLAB -->
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <h2>🤝 Open to</h2>
+
+I'm open to working on:
 
 <ul>
   <li>Freelance web apps &amp; business systems</li>
@@ -106,32 +202,63 @@ vault-secure-store/ campus-vote/        jzenn-studio/
 
 </td>
 
+<!-- MIDDLE: PANEL -->
+<td width="34%" align="center" valign="middle">
+    <a href="mailto:justineragaza26@gmail.com">
+        <img src="docs/assets/svg/pages/collaboration_panel.svg" width="200px" alt="Collaboration navigation panel" />
+    </a>
+</td>
+
 <!-- RIGHT: CONTACT -->
-<td width="50%" valign="top">
+<td width="33%" valign="top" align="center">
 
 <h2>📫 Contact</h2>
 
-<p>
-  <a href="https://jtine.com">
-    <img src="https://img.shields.io/badge/Portfolio-jtine.com-6d5bf0?style=flat-square&logo=vercel" alt="Portfolio" />
-  </a>
-</p>
-<p>
-  <a href="mailto:justineragaza26@gmail.com">
-    <img src="https://img.shields.io/badge/Email-justineragaza26%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-<p>
-  <a href="https://github.com/justinesestina">
-    <img src="https://img.shields.io/badge/GitHub-justinesestina-171515?style=flat-square&logo=github" alt="GitHub" />
-  </a>
-</p>
+<br>
+
+<a href="https://jtine.com">
+  <img src="https://img.shields.io/badge/Personal%20Website-jtine.com-6d5bf0?style=for-the-badge&logo=google-chrome" alt="Personal website link">
+</a>
+<br><br>
+
+<a href="mailto:justineragaza26@gmail.com">
+  <img src="https://img.shields.io/badge/email-justineragaza26%40gmail.com-red?style=for-the-badge&logo=gmail" alt="Email contact link">
+</a>
+<br><br>
+
+<a href="https://github.com/justinesestina">
+  <img src="https://img.shields.io/badge/github-justinesestina-171515?style=for-the-badge&logo=github" alt="GitHub profile link">
+</a>
 
 </td>
 
 </tr>
 </table>
 
+[![divider_twin_serpant](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/justinesestina)
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d5bf0,100:a855f7&height=120&section=footer" alt="Footer" />
+⚡ Shipping end-to-end web apps — React, TypeScript, Supabase
+</p>
+<p align="center">
+Star ⭐ the repos if they helped you!
+</p>
+
+<p align="center">
+  <a href="./.github/CODE_OF_CONDUCT.md">Code of Conduct</a> ·
+  <a href="./.github/CONTRIBUTING.md">Contributing</a> ·
+  <a href="./.github/SECURITY.md">Security</a>
+</p>
+
+
+
+<p align="center">
+    <a href="docs/easter-eggs/easter_egg.md">
+        <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/icons/devops/icon_heartbeat_node.svg" width="20px" alt="Hidden easter egg link">
+    </a>
+</p>
+
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d5bf0,100:a855f7&height=100&section=footer&width=100" alt="Profile footer wave"/>
 </p>
