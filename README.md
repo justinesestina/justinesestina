@@ -178,27 +178,11 @@
 
 
 <p align="center">
-  <img height="168" src="https://github-readme-streak-stats.herokuapp.com/?user=justinesestina&background=0d1117&ring=a78bfa&fire=c084fc&currStreakLabel=c4b5fd&sideLabels=c4b5fd&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&border=30363d&stroke=30363d" alt="Streak" />
-  &nbsp;
-  <img height="168" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=justinesestina&theme=midnight_purple" alt="Languages per repo" />
-</p>
-
-<p align="center">
-  <img width="98%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=justinesestina&background=0d1117&ring=a78bfa&fire=c084fc&currStreakLabel=c4b5fd&sideLabels=c4b5fd&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&border=30363d&stroke=30363d" alt="Streak" />
 </p>
 
 <p align="center">
   <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=justinesestina&theme=midnight_purple" alt="GitHub profile contribution summary" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=justinesestina&theme=discord&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" alt="GitHub trophies" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=justinesestina&theme=midnight_purple" alt="Most used languages" />
-  &nbsp;
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=justinesestina&theme=midnight_purple&utcOffset=8" alt="Commits by time of day" />
 </p>
 
 <p align="center">
