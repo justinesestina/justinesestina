@@ -184,6 +184,10 @@
 </p>
 
 <p align="center">
+  <img width="98%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
+</p>
+
+<p align="center">
   <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=justinesestina&theme=midnight_purple" alt="GitHub profile contribution summary" />
 </p>
 
