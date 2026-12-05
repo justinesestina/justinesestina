@@ -93,7 +93,9 @@
 [![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_data_capsul.svg)](https://github.com/justinesestina)
 
 
-# <img src="docs/assets/svg/icons/terminal.svg" width="24"> Technologies, Projects, and Domains
+<p align="center">
+  <img src="./docs/assets/svg/pages/tech_stack_title.svg" width="100%" alt="Tech Stack section title" />
+</p>
 
 <table border="0" cellspacing="10" cellpadding="0">
 <tr>
@@ -170,7 +172,9 @@
 
 [![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg)](https://github.com/justinesestina)
 
-### <img src="docs/assets/svg/icons/activity.svg" width="20"> Vital Statistics
+<p align="center">
+  <img src="./docs/assets/svg/pages/vital_stats_title.svg" width="100%" alt="Vital Statistics section title" />
+</p>
 
 
 <p align="center">
@@ -194,6 +198,10 @@
 </p>
 
 [![divider_twin_serpant](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/justinesestina)
+
+<p align="center">
+  <img src="./docs/assets/svg/pages/open_channels_title.svg" width="100%" alt="Open Channels section title" />
+</p>
 
 <table width="100%" border="0" cellspacing="10" cellpadding="0">
 <tr>
