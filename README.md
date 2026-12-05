@@ -174,13 +174,19 @@
 
 
 <p align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=justinesestina&show_icons=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&border_color=30363d" alt="GitHub stats" />
-  &nbsp;
   <img height="168" src="https://github-readme-streak-stats.herokuapp.com/?user=justinesestina&background=0d1117&ring=a78bfa&fire=c084fc&currStreakLabel=c4b5fd&sideLabels=c4b5fd&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&border=30363d&stroke=30363d" alt="Streak" />
+  &nbsp;
+  <img height="168" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=justinesestina&theme=midnight_purple" alt="GitHub stats" />
 </p>
 
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=justinesestina&bg_color=0d1117&color=c9d1d9&line=a78bfa&point=c084fc&area=true&area_color=6d5bf0&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=justinesestina&theme=midnight_purple" alt="GitHub profile contribution summary" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=justinesestina&theme=midnight_purple" alt="Most used languages" />
+  &nbsp;
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=justinesestina&theme=midnight_purple&utcOffset=8" alt="Commits by time of day" />
 </p>
 
 <p align="center">
