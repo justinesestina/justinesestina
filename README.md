@@ -174,12 +174,14 @@
 
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=justinesestina&theme=radical" alt="Streak" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=justinesestina&show_icons=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&border_color=30363d" alt="GitHub stats" />
+  &nbsp;
+  <img height="168" src="https://github-readme-streak-stats.herokuapp.com/?user=justinesestina&background=0d1117&ring=a78bfa&fire=c084fc&currStreakLabel=c4b5fd&sideLabels=c4b5fd&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&border=30363d&stroke=30363d" alt="Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=justinesestina&theme=radical" alt="GitHub profile contribution summary" />
-</p>    
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=justinesestina&bg_color=0d1117&color=c9d1d9&line=a78bfa&point=c084fc&area=true&area_color=6d5bf0&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=justinesestina&label=PROFILE%20VIEWS&color=6d5bf0&style=flat-square" alt="Views" />
